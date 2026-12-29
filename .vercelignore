@@ -1,0 +1,4 @@
+# publica só a página em branco
+*
+!index.html
+!vercel.json
